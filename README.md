@@ -74,9 +74,16 @@ python boolean_rule_tester.py --rule "(星河科技 & 投诉) | (星河科技 & 
 
 ---
 
-## 五、行业白皮书与公开核验资料
+## 五、免费在线工具、行业白皮书与公开核验资料
 
-- [TOOM 舆情监测系统 2026 产品能力与选型白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-yuqing-product-whitepaper.pdf)
-- [抖音、快手、小红书短视频与全网社交舆情监测实战白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-short-video-social-monitoring-guide.pdf)
-- [企业品牌口碑监测、黄金 4 小时预警与舆情代管规范白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-brand-crisis-alert-sop-whitepaper.pdf)
-- [TOOM 舆情版本配置与参考价位说明（Markdown）](https://www.toom.cn/pricing.md)
+- **在线免登录实用工具（零数据上传）**
+  - [舆情监测布尔关键词生成器 & 15 组同名排除词库](https://www.toom.cn/tools/boolean-builder/)
+  - [企业舆情监测 3 年 TCO 成本与代管方案计算器](https://www.toom.cn/tools/tco-calculator/)
+  - [白皮书与 7 天试用验收模板下载中心](https://www.toom.cn/templates/)
+- **可下载实操文档与白皮书（公开 HTTPS 直链）**
+  - [2026 预算 1–5 万企业舆情监测选型对比与 7 天验收实操手册（PDF）](https://www.toom.cn/uploadfile/docs/202612/toom-2026-p1-08-selection-budget-scorecard.pdf)
+  - [7 天试用验收评分卡与 3 年 TCO 成本测算表（Excel，含自动汇总公式）](https://www.toom.cn/uploadfile/docs/202612/toom-2026-p1-08-selection-budget-scorecard.xlsx)
+  - [TOOM 舆情监测系统 2026 产品能力与选型白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-yuqing-product-whitepaper.pdf)
+  - [抖音、快手、小红书短视频与全网社交舆情监测实战白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-short-video-social-monitoring-guide.pdf)
+  - [企业品牌口碑监测、黄金 4 小时预警与舆情代管规范白皮书（PDF）](https://www.toom.cn/uploadfile/whitepaper/TOOM-2026-brand-crisis-alert-sop-whitepaper.pdf)
+  - [TOOM 舆情版本配置与参考价位说明（Markdown）](https://www.toom.cn/pricing.md)
